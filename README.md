@@ -5,8 +5,6 @@ A temperature monitoring system that connects a simulated sensor to the cloud th
 ## Overview
 The project has two programs. The first one simulates a temperature sensor: it generates realistic readings and sends them to the cloud. The second one is a monitoring dashboard that receives these readings as they arrive and displays them. The dashboard can also send commands to the sensor, such as pausing it or changing how often it sends data.
 
-The project was developed for the Cloud Computing course at Selçuk University.
-
 ## Screenshots
 
 ### Dashboard
@@ -27,8 +25,6 @@ The two programs never talk to each other directly; all communication goes throu
 - Progress bar that changes color by temperature: green below 25, orange from 25 to 30, red above 30.
 - Live statistics: minimum, maximum, average and number of messages received.
 - Remote control of the sensor: pause, resume, change the send interval, and close both programs.
-- Connection strings are kept in a separate file that is never uploaded to GitHub.
-
 ## Technologies
 - C# and .NET Framework 4.8
 - Windows Forms with the Chart control
