@@ -28,17 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea5 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend5 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series5 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
             this.pnlControls = new System.Windows.Forms.Panel();
             this.lblSensorStatus = new System.Windows.Forms.Label();
             this.btnCloseAll = new System.Windows.Forms.Button();
-            this.btnResume = new System.Windows.Forms.Button();
-            this.btnPause = new System.Windows.Forms.Button();
             this.btnApply = new System.Windows.Forms.Button();
-            this.numInterval = new System.Windows.Forms.NumericUpDown();
             this.lblIntervalTitle = new System.Windows.Forms.Label();
+            this.btnResume = new System.Windows.Forms.Button();
+            this.numInterval = new System.Windows.Forms.NumericUpDown();
+            this.btnPause = new System.Windows.Forms.Button();
             this.pnlTop = new System.Windows.Forms.Panel();
             this.lblScaleMin = new System.Windows.Forms.Label();
             this.lblBarValue = new System.Windows.Forms.Label();
@@ -86,7 +86,7 @@
             this.lblSensorStatus.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblSensorStatus.Location = new System.Drawing.Point(13, 245);
             this.lblSensorStatus.Name = "lblSensorStatus";
-            this.lblSensorStatus.Size = new System.Drawing.Size(154, 56);
+            this.lblSensorStatus.Size = new System.Drawing.Size(136, 56);
             this.lblSensorStatus.TabIndex = 6;
             this.lblSensorStatus.Text = "Sensor status: \r\n--";
             // 
@@ -102,26 +102,6 @@
             this.btnCloseAll.Text = "Close all";
             this.btnCloseAll.UseVisualStyleBackColor = true;
             // 
-            // btnResume
-            // 
-            this.btnResume.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnResume.Location = new System.Drawing.Point(15, 169);
-            this.btnResume.Name = "btnResume";
-            this.btnResume.Size = new System.Drawing.Size(194, 42);
-            this.btnResume.TabIndex = 4;
-            this.btnResume.Text = "Resume";
-            this.btnResume.UseVisualStyleBackColor = true;
-            // 
-            // btnPause
-            // 
-            this.btnPause.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnPause.Location = new System.Drawing.Point(15, 121);
-            this.btnPause.Name = "btnPause";
-            this.btnPause.Size = new System.Drawing.Size(194, 42);
-            this.btnPause.TabIndex = 3;
-            this.btnPause.Text = "Pause";
-            this.btnPause.UseVisualStyleBackColor = true;
-            // 
             // btnApply
             // 
             this.btnApply.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -131,6 +111,26 @@
             this.btnApply.TabIndex = 2;
             this.btnApply.Text = "Apply";
             this.btnApply.UseVisualStyleBackColor = true;
+            // 
+            // lblIntervalTitle
+            // 
+            this.lblIntervalTitle.AutoSize = true;
+            this.lblIntervalTitle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblIntervalTitle.Location = new System.Drawing.Point(3, 11);
+            this.lblIntervalTitle.Name = "lblIntervalTitle";
+            this.lblIntervalTitle.Size = new System.Drawing.Size(174, 28);
+            this.lblIntervalTitle.TabIndex = 0;
+            this.lblIntervalTitle.Text = "Send interval (sec):";
+            // 
+            // btnResume
+            // 
+            this.btnResume.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnResume.Location = new System.Drawing.Point(15, 169);
+            this.btnResume.Name = "btnResume";
+            this.btnResume.Size = new System.Drawing.Size(194, 42);
+            this.btnResume.TabIndex = 4;
+            this.btnResume.Text = "Resume";
+            this.btnResume.UseVisualStyleBackColor = true;
             // 
             // numInterval
             // 
@@ -155,15 +155,15 @@
             0,
             0});
             // 
-            // lblIntervalTitle
+            // btnPause
             // 
-            this.lblIntervalTitle.AutoSize = true;
-            this.lblIntervalTitle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblIntervalTitle.Location = new System.Drawing.Point(3, 11);
-            this.lblIntervalTitle.Name = "lblIntervalTitle";
-            this.lblIntervalTitle.Size = new System.Drawing.Size(199, 28);
-            this.lblIntervalTitle.TabIndex = 0;
-            this.lblIntervalTitle.Text = "Send interval (sec):";
+            this.btnPause.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnPause.Location = new System.Drawing.Point(15, 121);
+            this.btnPause.Name = "btnPause";
+            this.btnPause.Size = new System.Drawing.Size(194, 42);
+            this.btnPause.TabIndex = 3;
+            this.btnPause.Text = "Pause";
+            this.btnPause.UseVisualStyleBackColor = true;
             // 
             // pnlTop
             // 
@@ -229,24 +229,24 @@
             // 
             // chartTemperature
             // 
-            chartArea5.Name = "ChartArea1";
-            this.chartTemperature.ChartAreas.Add(chartArea5);
-            legend5.Name = "Legend1";
-            this.chartTemperature.Legends.Add(legend5);
+            chartArea1.Name = "ChartArea1";
+            this.chartTemperature.ChartAreas.Add(chartArea1);
+            legend1.Name = "Legend1";
+            this.chartTemperature.Legends.Add(legend1);
             this.chartTemperature.Location = new System.Drawing.Point(12, 104);
             this.chartTemperature.Name = "chartTemperature";
-            series5.ChartArea = "ChartArea1";
-            series5.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Spline;
-            series5.Legend = "Legend1";
-            series5.Name = "Temperature";
-            this.chartTemperature.Series.Add(series5);
+            series1.ChartArea = "ChartArea1";
+            series1.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Spline;
+            series1.Legend = "Legend1";
+            series1.Name = "Temperature";
+            this.chartTemperature.Series.Add(series1);
             this.chartTemperature.Size = new System.Drawing.Size(836, 300);
             this.chartTemperature.TabIndex = 3;
             this.chartTemperature.Text = "chart1";
             // 
             // pnlStats
             // 
-            this.pnlStats.BackColor = System.Drawing.SystemColors.Info;
+            this.pnlStats.BackColor = System.Drawing.SystemColors.ControlLightLight;
             this.pnlStats.Controls.Add(this.lblConnectionTitle);
             this.pnlStats.Controls.Add(this.lblConnection);
             this.pnlStats.Controls.Add(this.lblMinTitle);
