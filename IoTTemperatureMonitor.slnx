@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TemperatureDashboard/TemperatureDashboard.csproj" Id="d2e3f9fc-4070-4e7c-816a-9d3c333e63a1" />
+  <Project Path="TemperatureSensor/TemperatureSensor.csproj" Id="186c2bca-e6e8-4d51-ad7b-f04673f32531" />
+</Solution>
