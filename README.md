@@ -8,7 +8,11 @@ The project has two programs. The first one simulates a temperature sensor: it g
 The project was developed for the Cloud Computing course at Selçuk University.
 
 ## Screenshots
+
+### Dashboard
 ![Dashboard](screenshots/dashboard.png)
+
+### Sensor
 ![Sensor](screenshots/sensor.png)
 
 ## Architecture
